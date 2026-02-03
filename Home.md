@@ -1,0 +1,1 @@
+This GitHub Wiki hosts open educational resources that support pharmaceutical data science education and collaboration, e.g., external notebooks, exercises, and demo projects.
