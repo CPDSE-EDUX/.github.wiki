@@ -6,3 +6,5 @@
   * [Git](Tutorials-&-Documentation#git)
 
 * [Tools & Platforms](Tools-&-Platforms)
+
+* [Public Datasets](Public-Datasets)
