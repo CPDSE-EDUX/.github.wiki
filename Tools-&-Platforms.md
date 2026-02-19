@@ -12,7 +12,3 @@ You need to install both, the programming language and an IDE that provides a us
 
 * [Python](https://www.python.org/downloads/) (Language)
 * [Visual Studio Code](https://code.visualstudio.com/) (IDE)
-
-## Setup
-
-## Hello World & Beyond
