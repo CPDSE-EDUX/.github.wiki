@@ -12,6 +12,6 @@
 * [Public Datasets](Public-Datasets)
 
 ## ➡️ Getting Started
-* [Installation](Getting Started)
+* [Installation](Getting-Started#installation)
   * R
   * Python
