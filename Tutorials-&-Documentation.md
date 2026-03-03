@@ -13,6 +13,8 @@
 
 ## Git
 * [HeaDS git & GitHub Workshop](https://github.com/Center-for-Health-Data-Science/git-GitHub-workshop)
+* [Git and GitHub Tutorial](https://www.w3schools.com/git/git_intro.asp?remote=github)
+* [Git Cheat Sheet](https://git-scm.com/cheat-sheet)
 
 ## Jupyter
 * []()
